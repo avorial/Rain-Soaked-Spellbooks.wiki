@@ -29,7 +29,11 @@
 
 ## Lost Chantry (Cubbyhole)
 * Brawyn Elspeth
+![Branwyn Elspeth](https://user-images.githubusercontent.com/65983414/193117032-e2b583c3-d909-4b00-a83c-1f9bc3e3b19e.png)
+
 * Hype
+![Hype](https://user-images.githubusercontent.com/65983414/193117020-b38b833e-adc0-401b-a012-48a0f92c417c.png)
+
 * Lisa Yokahama
 ![Lisa Yokahama](https://user-images.githubusercontent.com/65983414/193116108-d5f54bcd-33fe-4778-9134-68871f68f004.png)
 
@@ -79,23 +83,43 @@
 ![Zhào Ta Shu (Wu-Keng)](https://user-images.githubusercontent.com/65983414/193114438-8777a921-acd1-4f1f-9e51-7b80c5046395.jpg)
 
 * ## Microsoft's VA's
-* August White
+* August White ![Augustus White](https://user-images.githubusercontent.com/65983414/193116884-53e458db-5e2b-4300-9868-54599ccc2fe8.jpg)
 * Jasper Parker
+<img width="221" alt="Jasper Parker" src="https://user-images.githubusercontent.com/65983414/193117222-9fd4f953-7fe6-4e8a-a55b-ae3dda9bb06b.png">
+
 ## Quadigsii (Water Mages)
 * Norton Byrkos
+![external-content duckduckgo](https://user-images.githubusercontent.com/65983414/193117239-cd4a76ad-196a-4e17-a393-2e64554746fd.jpg)
+
 ## Siginiq (Land Mages)
 * Shik Shik Maniu
+![Shik Shik Maniu](https://user-images.githubusercontent.com/65983414/193116805-d58bb2ec-669c-4a82-a2a5-419ec066e57d.jpg)
+
 
 # Unionists
 ## King County Airport
 * Brian Baird
+![Brian Baird (Iteration x)](https://user-images.githubusercontent.com/65983414/193117287-0ad86fb2-d6f8-45a4-b3b2-29d8fbf337dd.jpg)
+
 * Cyril Gosstocks
+![Cyril Gosstocks (NWO)](https://user-images.githubusercontent.com/65983414/193117301-a3afd023-ce35-4442-8267-b334a3ff7e6c.jpg)
+
 * Edward L Dandridge
+![Edward L  Dandridge (Syndicate)](https://user-images.githubusercontent.com/65983414/193117324-c91606a1-c0f9-4020-a7d7-a3d6fe52d687.jpg)
+
 ## Wescu - Amperity
 * Blakely Patel
+![Blakely Patel (Syndicate)](https://user-images.githubusercontent.com/65983414/193117296-92504c6e-6294-4a2e-adc8-928ffa783382.jpg)
+
 * Eston Mccarthy
+![Easton Mccarty (New World Order)](https://user-images.githubusercontent.com/65983414/193117316-d018b387-69a8-48e6-816f-fd70263eaba3.jpg)
+
 * Frank davision 
+![Frank Davidson (Iteration X)](https://user-images.githubusercontent.com/65983414/193117342-3e209a89-494c-4ce6-be9e-a675f559de7f.jpg)
+
 * Jordyn Gilbert
+![Jordyn Gilbert (Progeneters)](https://user-images.githubusercontent.com/65983414/193117353-ed12171f-2071-426a-b9f8-439843282426.jpg)
+
 * Chris Richardson
 
 
@@ -103,10 +127,14 @@
 # Other Supernaturals
 ## Arcanum
 * Isbella Montague
+![Isebella Montague](https://user-images.githubusercontent.com/65983414/193117138-764b83b7-b84e-4903-8ee5-a6983fd3f5db.jpg)
+
 * John Johnston
 <img width="568" alt="Johan Johnston" src="https://user-images.githubusercontent.com/65983414/193116481-6370301d-7427-4534-86ee-b69b76704b12.png">
 
 * Tristan Cooper
+![Tristan Cooper](https://user-images.githubusercontent.com/65983414/193117180-6f37cd47-44f5-4493-9b5e-d96e2b824851.jpg)
+
 ## Fae Folk
 * Lady Ouja Merryweather
 ![Lady Ouija Merryweather](https://user-images.githubusercontent.com/65983414/193116495-0aed3dae-aaf1-47d0-8b51-0dba077c1960.jpg)
