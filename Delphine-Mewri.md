@@ -1,6 +1,8 @@
 Name: Delphine Mewri
 
 ![Delphine Mewri](https://user-images.githubusercontent.com/65983414/193103283-48db96c0-d406-4f7e-ae3f-49e83565492b.jpg)
+
+
 History
 Delphine was born in Port Talbot, Wales, to Margery and Sean Holton. From an early age she was fascinated with magic. It's all in the wrist, her grandfather used to say as he'd show her how to do the coin-from-the-ear trick over and over until she had mastered it.
 
