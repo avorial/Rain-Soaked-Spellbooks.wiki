@@ -1,6 +1,6 @@
 Name: Breanna Eaton
 
-https://user-images.githubusercontent.com/65983414/193102218-98978330-1f16-456c-a600-37031339cf01.jpg
+![Breanna Eaton](https://user-images.githubusercontent.com/65983414/193102218-98978330-1f16-456c-a600-37031339cf01.jpg)
 
 History
 
