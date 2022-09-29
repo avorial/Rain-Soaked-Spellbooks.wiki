@@ -104,29 +104,54 @@
 ## Arcanum
 * Isbella Montague
 * John Johnston
+<img width="568" alt="Johan Johnston" src="https://user-images.githubusercontent.com/65983414/193116481-6370301d-7427-4534-86ee-b69b76704b12.png">
+
 * Tristan Cooper
 ## Fae Folk
 * Lady Ouja Merryweather
+![Lady Ouija Merryweather](https://user-images.githubusercontent.com/65983414/193116495-0aed3dae-aaf1-47d0-8b51-0dba077c1960.jpg)
+
 * Squire Gaston Isaccs
+![Squire Gaston Isaccs](https://user-images.githubusercontent.com/65983414/193116662-40583e6c-c706-41c9-b523-4b675e79d70c.png)
+
 ## Formi
 * Masha Predeski
+![Masha Predeski](https://user-images.githubusercontent.com/65983414/193116546-19bb86a2-64db-4ed0-a181-882ab46b44fb.png)
+
 * Nicolai Predeski
+![Nicolai Predeski](https://user-images.githubusercontent.com/65983414/193116555-44f70548-a8e6-4148-89f2-9b3af0cd3e01.png)
+
 * Yuri Predeski
+![Yuri Predeski](https://user-images.githubusercontent.com/65983414/193116564-f77c3eb9-9acc-409e-ba9f-5df90b9f772d.png)
+
 ## Shapechangers
 * Vyacheslav Ivankov Mogilevich
+![Vyacheslav Ivankov Mogilevich](https://user-images.githubusercontent.com/65983414/193116684-87f050dc-0272-48f6-b0cd-bcf8da7b7452.jpg)
+
 ## Vampires
 * Abaigal Marlin
+![Abigail Marlin](https://user-images.githubusercontent.com/65983414/193116403-af19ff70-7be0-41f3-ada9-5c441ed375d6.png)
+
 * Cristavo Barreto
 * Dominac Meyer
 * Dylan Marx
 * Isla Runonakoski
 * Liam Kayser
 * Luca Van Blerk
+![Luca Van Blerk (tremere)](https://user-images.githubusercontent.com/65983414/193116522-8939e63c-0329-4e94-9c26-9ad085646327.jpg)
+
 * Oliver Nyberg
 * Paul Brehannin
+![Paul Brehannin](https://user-images.githubusercontent.com/65983414/193116583-d8eb9b90-1121-4859-a84f-c6845540c5c0.jpg)
+
 * Puspa Batta
 * Salome Espinoza
 * Sokol Asllani
+![Sokol Asllani (Sabbat)](https://user-images.githubusercontent.com/65983414/193116632-b5dba279-5bd9-4066-91aa-aba4a3dd4076.png)
+
 * Victoria Schmitz
 * Ambrose Gudko
+![Ambrose Gudko](https://user-images.githubusercontent.com/65983414/193116439-fb98229f-1f53-4aab-80a3-f52a8661371a.jpg)
+
 * Pavel
+![Pavel](https://user-images.githubusercontent.com/65983414/193116595-5e77ab16-6ffc-4006-b576-7dffd388bf47.jpg)
