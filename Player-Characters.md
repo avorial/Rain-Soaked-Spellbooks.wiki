@@ -2,5 +2,4 @@
 * [[Delphine Mewri]]
 * [[Jacob Rollins]]
 * [[Jonathan Baker]]
-* [[Mark Cox]]
 * [[Piers Blackthorn]]
