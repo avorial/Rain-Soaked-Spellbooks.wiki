@@ -1,29 +1,65 @@
 # Hermatics
 ## Braemar College
 * David Peter Jones
+![David Peter Jones (Fortunae)](https://user-images.githubusercontent.com/65983414/193115893-be0265f7-8cd5-41f3-9f6a-7569de8ffcd0.png)
+
 * Giovanna Cisneros
+![Giovanna Cisneros (Janissary)](https://user-images.githubusercontent.com/65983414/193115958-f3d4bc84-f8aa-4e33-a8f9-2e2a2b08f125.png)
+
 * Hatshepsut Tabaith Kashaf
+![Headmistress Hatshepsut Tabitha Kashaf (Shea)](https://user-images.githubusercontent.com/65983414/193115896-741f1cc7-fdbc-4b6b-9936-59af8447445c.png)
+
 * Lee Holland
+![Lee Holland (Thig)](https://user-images.githubusercontent.com/65983414/193115970-bff4aaad-6d2f-4392-8b18-91d7c76a2359.png)
+
 * Livia Basqualle
+![Livia Basqualle (ExMis Solificati)](https://user-images.githubusercontent.com/65983414/193115906-7144a815-4e82-4e39-a41f-07f260ae3251.png)
+
 * Nicholas Avery
+![Nicholas Avery (Quaesitor)](https://user-images.githubusercontent.com/65983414/193115914-952d3556-3bf1-4568-b63e-4ef1f5cd6ec9.png)
+
 * Sierra Pennington
+![Sierra Pennington (Bonisagus)](https://user-images.githubusercontent.com/65983414/193115983-c1072122-9f9d-4133-86e5-7204ca0e89b9.png)
+
 * Victor Navarro
+![Victor Navarro (Tytalan)](https://user-images.githubusercontent.com/65983414/193115921-76e47b0a-a0d9-480f-9d4f-48cc47e0ef90.png)
+
 * Zachariah Mcguire
+![Zachariah Mcguire (Flambeau)](https://user-images.githubusercontent.com/65983414/193115989-10850a2d-0e07-4841-8e06-0037b78cde97.png)
+
 ## Lost Chantry (Cubbyhole)
 * Brawyn Elspeth
 * Hype
 * Lisa Yokahama
+![Lisa Yokahama](https://user-images.githubusercontent.com/65983414/193116108-d5f54bcd-33fe-4778-9134-68871f68f004.png)
+
 * Rudolfo Ouspensky
+<img width="270" alt="Rudolfo Ouspensky" src="https://user-images.githubusercontent.com/65983414/193116119-6662e660-4598-4349-915b-f89419ceeb15.png">
+
 * Shawn Cornell
 ## Portland Chantry
 * Aura Martinez
+![Master Aurora Martinez (Tytalan)](https://user-images.githubusercontent.com/65983414/193116168-6f44be14-9224-4039-9ab4-93a5cfbee3b9.jpg)
+
 * Berine Fitzroy
+![Apprentice Bernie Fitzroy (Quaesitor)](https://user-images.githubusercontent.com/65983414/193116046-b071a786-779b-478b-9cb7-a3f2ac828902.jpg)
+
 * Regent Orin Nerissa
+![High Regent Orion Nerissa (Bonisagus)](https://user-images.githubusercontent.com/65983414/193116075-501ebd87-5b63-4705-9c51-103bf72f212b.jpg)
+
 ## Lost Chantry (WESCU)
 * Joshua Walker
+![Apprentice Joshua Walker (Tytalus)](https://user-images.githubusercontent.com/65983414/193116231-3be2d320-ebf7-481f-b56d-e946d89105e5.jpg)
+
 * Madelyn Smith
+![Apprentice Madelyn Smith (Quaesitori)](https://user-images.githubusercontent.com/65983414/193116223-2ea9c03f-b31d-473d-af2d-ed91b4db986b.jpg)
+
 * Regent Calivn James
+![Regent Calvin James (Bonisagus)](https://user-images.githubusercontent.com/65983414/193116188-db197792-bc57-4074-8559-06c5789f35e0.jpg)
+
 * Rowen Ward
+![Apprentice Rowan Ward (Criamon)](https://user-images.githubusercontent.com/65983414/193116066-57c72dab-3418-4c18-935a-4719a0cdeb5d.jpg)
+
 
 # Tradition Mages
 ## Beatclicks
