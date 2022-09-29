@@ -28,10 +28,20 @@
 # Tradition Mages
 ## Beatclicks
 * Elsa Reinheart
-* Elix Maletras
+![Elsa Reinheart (Celestial Chorus)](https://user-images.githubusercontent.com/65983414/193114363-7d778d4a-eab4-4ba2-8425-ded53f62de85.jpg)
+
+* Flix Maletras
+![Félix Malétras (Hollow One)](https://user-images.githubusercontent.com/65983414/193114406-9c9e2aa9-13c9-44f4-b2c5-c9efaeeb8d19.png)
+
 * James Goodwin
+![James Goodwin (Euthantaos)](https://user-images.githubusercontent.com/65983414/193114417-0accadfa-472a-41ca-b965-ef76f37c3c0a.jpg)
+
 * Li Ming Tao
+![Lǐ Míng Tāo (Akashic Brotherhood)](https://user-images.githubusercontent.com/65983414/193114425-4de8e9a6-fe9c-42fe-b12b-cacf4adb1199.jpg)
+
 * Zhao Ta Shu
+![Zhào Ta Shu (Wu-Keng)](https://user-images.githubusercontent.com/65983414/193114438-8777a921-acd1-4f1f-9e51-7b80c5046395.jpg)
+
 * ## Microsoft's VA's
 * August White
 * Jasper Parker
